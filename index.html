@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="" />
+    <title>VISCOSIT</title>
+    <link rel="icon" href="assets/favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/landing.css" />
+  </head>
+  <body>
+    <header class="hero" id="top">
+      <nav class="lang-switch" aria-label="Nyelv">
+        <button type="button" class="lang-btn is-active" data-lang="hu" aria-pressed="true">HU</button>
+        <span class="lang-divider" aria-hidden="true">|</span>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </nav>
+      <h1 class="hero-title" aria-label="VISCOSIT">
+        <span class="hero-part">VISC</span>
+        <img class="hero-mascot" src="assets/favicon.png" alt="" width="120" height="120" decoding="async" />
+        <span class="hero-part">SIT</span>
+      </h1>
+      <button type="button" class="hero-scroll" id="hero-scroll" aria-label="">↓</button>
+    </header>
+
+    <main>
+      <section class="section section--alt" id="about">
+        <div class="section-inner">
+          <h2 class="section-heading" data-i18n="aboutTitle"></h2>
+          <p class="section-sub" data-i18n="aboutSubtitle"></p>
+          <p class="about-lead" data-i18n="aboutLead"></p>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="section-inner">
+          <h2 class="section-heading" data-i18n="featuresTitle"></h2>
+          <div class="features-grid">
+            <article class="feature-card">
+              <h3 data-i18n="feature1Title"></h3>
+              <p data-i18n="feature1Text"></p>
+            </article>
+            <article class="feature-card">
+              <h3 data-i18n="feature2Title"></h3>
+              <p data-i18n="feature2Text"></p>
+            </article>
+            <article class="feature-card">
+              <h3 data-i18n="feature3Title"></h3>
+              <p data-i18n="feature3Text"></p>
+            </article>
+            <article class="feature-card">
+              <h3 data-i18n="feature4Title"></h3>
+              <p data-i18n="feature4Text"></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="heroes">
+        <div class="section-inner">
+          <h2 class="section-heading" data-i18n="heroesTitle"></h2>
+          <p class="section-sub" data-i18n="heroesSubtitle"></p>
+          <div class="heroes-grid">
+            <article class="hero-card hero-card--common">
+              <div class="hero-card__body">
+                <div class="hero-card__img-wrap">
+                  <img class="hero-card__img" src="assets/buvar_porte.png" alt="" width="112" height="112" loading="lazy" decoding="async" />
+                </div>
+                <h3 class="hero-card__name" data-i18n="heroGoldName"></h3>
+                <p class="hero-card__rarity" data-i18n="heroGoldRarity"></p>
+                <p class="hero-card__blurb" data-i18n="heroGoldBlurb"></p>
+              </div>
+            </article>
+            <article class="hero-card hero-card--legendary">
+              <div class="hero-card__body">
+                <div class="hero-card__img-wrap">
+                  <img class="hero-card__img" src="assets/lovas_portre.png" alt="" width="112" height="112" loading="lazy" decoding="async" />
+                </div>
+                <h3 class="hero-card__name" data-i18n="heroHorseName"></h3>
+                <p class="hero-card__rarity" data-i18n="heroHorseRarity"></p>
+                <p class="hero-card__blurb" data-i18n="heroHorseBlurb"></p>
+              </div>
+            </article>
+            <article class="hero-card hero-card--mythic">
+              <div class="hero-card__body">
+                <div class="hero-card__img-wrap">
+                  <img class="hero-card__img" src="assets/Nyul_portre.png" alt="" width="112" height="112" loading="lazy" decoding="async" />
+                </div>
+                <h3 class="hero-card__name" data-i18n="heroNyulfiName"></h3>
+                <p class="hero-card__rarity" data-i18n="heroNyulfiRarity"></p>
+                <p class="hero-card__blurb" data-i18n="heroNyulfiBlurb"></p>
+              </div>
+            </article>
+            <article class="hero-card hero-card--mythic">
+              <div class="hero-card__body">
+                <div class="hero-card__img-wrap">
+                  <img class="hero-card__img" src="assets/COSMO_portre.png" alt="" width="112" height="112" loading="lazy" decoding="async" />
+                </div>
+                <h3 class="hero-card__name" data-i18n="heroCosmoName"></h3>
+                <p class="hero-card__rarity" data-i18n="heroCosmoRarity"></p>
+                <p class="hero-card__blurb" data-i18n="heroCosmoBlurb"></p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta" id="play">
+        <div class="section-inner">
+          <h2 class="section-heading" data-i18n="ctaTitle"></h2>
+          <p class="cta-text" data-i18n="ctaText"></p>
+          <a class="btn-play" id="play-btn" href="#"></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <section class="footer-impressum" aria-labelledby="impressum-heading">
+          <h2 id="impressum-heading" class="footer-impressum-title" data-i18n="impressumTitle"></h2>
+          <ul class="footer-credits">
+            <li data-i18n="creditAron"></li>
+            <li data-i18n="creditBence"></li>
+            <li data-i18n="creditKristof"></li>
+          </ul>
+        </section>
+        <p class="footer-meta">
+          <span data-i18n="footerCopy"></span>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a href="#top" data-i18n="footerBack"></a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/landing.js"></script>
+  </body>
+</html>
